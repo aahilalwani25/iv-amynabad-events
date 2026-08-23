@@ -1,4 +1,4 @@
-package com.aahilalwani.ismailivolunteersapp
+package com.ismailivolunteers.app
 import expo.modules.splashscreen.SplashScreenManager
 
 import android.os.Build

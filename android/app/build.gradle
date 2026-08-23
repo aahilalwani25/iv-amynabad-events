@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'com.aahilalwani.ismailivolunteersapp'
+    namespace 'com.ismailivolunteers.app'
     defaultConfig {
-        applicationId 'com.aahilalwani.ismailivolunteersapp'
+        applicationId 'com.ismailivolunteers.app'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

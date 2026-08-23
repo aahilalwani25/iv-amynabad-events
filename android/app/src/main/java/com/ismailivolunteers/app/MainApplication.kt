@@ -1,4 +1,4 @@
-package com.aahilalwani.ismailivolunteersapp
+package com.ismailivolunteers.app
 
 import android.app.Application
 import android.content.res.Configuration

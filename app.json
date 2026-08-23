@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "ismaili-volunteers-app",
-    "slug": "ismaili-volunteers-app",
+    "slug": "iv-portal-amynabad",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -11,9 +11,8 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
-      
       "predictiveBackGestureEnabled": false,
-      "package": "com.aahilalwani.ismailivolunteersapp"
+      "package": "com.ismailivolunteers.app"
     },
     "web": {
       "output": "static",
@@ -33,6 +32,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "51265bbc-cac8-4cd9-9964-cbc2364ebe52"
+      }
     }
   }
 }
